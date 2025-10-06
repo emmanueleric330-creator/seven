@@ -1,0 +1,35 @@
+
+body{
+    background-color:darkblue;
+    padding: 7em 21em;
+    
+}
+
+.max{
+    background-color: white;
+    display: flex;
+    padding: 2em ;
+    gap: 2em;
+    
+}
+
+.jay{
+    font-size: 40px;
+    padding: 10px;
+}
+
+.last{
+    background-color: white;
+    border-radius: 5px;
+    padding: 10px 39px;
+    margin: 20px;
+    cursor: pointer;
+}
+
+#last{
+    background-color: blue;
+    border-radius: 5px;
+    padding: 8px 50px ;
+    margin: 2px 4px;
+    cursor: pointer;
+}
